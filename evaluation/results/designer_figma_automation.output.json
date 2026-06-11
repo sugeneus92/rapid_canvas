@@ -1,0 +1,155 @@
+{
+  "persona_id": "designer_figma_automation",
+  "goal": "Automate repetitive Figma design token cleanup with a simple plugin",
+  "time_budget_minutes": 135,
+  "curriculum": [
+    {
+      "rank": 1,
+      "video_id": "fixture-figma-selected-nodes",
+      "title": "Figma Plugin Selected Nodes and Batch Cleanup",
+      "channel": "Fixture Design Engineering",
+      "url": "https://www.youtube.com/results?search_query=Figma+plugin+selected+nodes+batch+cleanup",
+      "duration_minutes": 30,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the fundamentals stage because it covers cleanup, design, figma, Figma plugin API for this goal within 30 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Figma, design systems, which the learner already knows. Evidence: Builds a concrete cleanup plugin around selected nodes, type checks, layer names, color fills, guardrails for empty selection, and simple status messages.",
+      "covers": [
+        "cleanup",
+        "design",
+        "figma",
+        "Figma plugin API",
+        "plugin",
+        "plugin UI"
+      ],
+      "skips_for_learner": [
+        "Figma",
+        "design systems"
+      ]
+    },
+    {
+      "rank": 2,
+      "video_id": "fixture-figma-plugin",
+      "title": "Build Your First Figma Plugin with JavaScript",
+      "channel": "Fixture Design Engineering",
+      "url": "https://www.youtube.com/results?search_query=build+first+Figma+plugin+JavaScript+tutorial",
+      "duration_minutes": 41,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the fundamentals stage because it covers design, figma, Figma plugin manifest, plugin for this goal within 41 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Figma, which the learner already knows. Evidence: Explains the Figma plugin manifest, UI iframe, client code, selected nodes, style updates, and packaging from a designer's perspective.",
+      "covers": [
+        "design",
+        "figma",
+        "Figma plugin manifest",
+        "plugin",
+        "plugin UI",
+        "selected nodes"
+      ],
+      "skips_for_learner": [
+        "Figma"
+      ]
+    },
+    {
+      "rank": 3,
+      "video_id": "fixture-figma-api",
+      "title": "Automate Figma Design Tokens with the Plugin API",
+      "channel": "Fixture Design Engineering",
+      "url": "https://www.youtube.com/results?search_query=Figma+plugin+API+design+tokens+automation",
+      "duration_minutes": 36,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the project stage because it covers automate, design, design token export, figma for this goal within 36 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Figma, JSON, which the learner already knows. Evidence: Uses the Figma Plugin API to inspect local styles, extract design tokens, serialize JSON, handle missing names, and build a minimal plugin UI.",
+      "covers": [
+        "automate",
+        "design",
+        "design token export",
+        "figma",
+        "Figma plugin API",
+        "plugin"
+      ],
+      "skips_for_learner": [
+        "Figma",
+        "JSON"
+      ]
+    },
+    {
+      "rank": 4,
+      "video_id": "fixture-figma-plugin-ui",
+      "title": "Figma Plugin UI: Build a Simple Control Panel",
+      "channel": "Fixture Design Engineering",
+      "url": "https://www.youtube.com/results?search_query=Figma+plugin+UI+iframe+control+panel+tutorial",
+      "duration_minutes": 28,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the project stage because it covers design, figma, Figma plugin manifest, plugin for this goal within 28 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Figma, which the learner already knows. Evidence: Explains plugin UI iframe structure, postMessage between UI and plugin code, simple controls, export settings, and packaging a designer-friendly interface.",
+      "covers": [
+        "design",
+        "figma",
+        "Figma plugin manifest",
+        "plugin",
+        "plugin UI",
+        "simple"
+      ],
+      "skips_for_learner": [
+        "Figma"
+      ]
+    }
+  ],
+  "total_duration_minutes": 135,
+  "reasoning_trace": {
+    "source_mode": "fixture",
+    "search_queries_used": [
+      "Figma plugin manifest automate tutorial",
+      "Figma plugin API automate tutorial",
+      "selected nodes automate tutorial",
+      "plugin UI automate tutorial",
+      "design token export automate tutorial",
+      "Automate repetitive Figma design token cleanup with a simple plugin project tutorial",
+      "automate repetitive figma design hands on project",
+      "Automate repetitive Figma design token cleanup with a simple plugin for experienced developers"
+    ],
+    "candidates_considered": 17,
+    "candidates_rejected_summary": [
+      {
+        "title": "Polish a Vite React App: Testing, Accessibility, and Deploy",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Write and Benchmark a PyTorch CUDA Extension",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Container Networking for Local Postgres Pipelines",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Docker Compose for Local Data Stacks",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Optimizing Matrix Multiplication Kernels with Shared Memory Tiling",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "React Hooks by Building a Local State Habit List",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Build a Habit Tracker in React from Scratch",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Docker Volumes and Environment Variables for Python Jobs",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "SQL Practice Lab: Answer Business Questions",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Docker for Data Pipelines: Hands-on ETL Container",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      }
+    ],
+    "deduplication_notes": "No near-duplicate selected videos crossed the overlap threshold.",
+    "budget_tradeoffs": "Greedy budget packing chose 4 videos totaling 135 minutes from 4 eligible candidates (17 scored), targeting 3-5 videos for this budget."
+  },
+  "warnings": [
+    "Used the bundled fixture catalog because live YouTube discovery was not available or not requested."
+  ]
+}

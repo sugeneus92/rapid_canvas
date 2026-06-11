@@ -1,0 +1,12 @@
+{
+  "persona_id": "designer_figma_automation",
+  "goal": "Automate repetitive Figma design token cleanup with a simple plugin",
+  "time_budget_minutes": 135,
+  "user_context": {
+    "background": "Product designer with light JavaScript experience from small website tweaks",
+    "known": ["Figma", "design systems", "basic JavaScript", "JSON"],
+    "unknown": ["Figma plugin manifest", "Figma plugin API", "selected nodes", "plugin UI", "design token export"],
+    "constraints": "Use designer-friendly explanations and concrete plugin projects. Avoid assuming professional software engineering experience."
+  },
+  "notes": "Exercises career-pivot background and nontraditional learner context."
+}

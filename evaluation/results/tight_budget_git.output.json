@@ -1,0 +1,91 @@
+{
+  "persona_id": "tight_budget_git",
+  "goal": "Fix messy Git history and understand rebase vs merge for team workflows",
+  "time_budget_minutes": 60,
+  "curriculum": [
+    {
+      "rank": 1,
+      "video_id": "fixture-git-interactive",
+      "title": "Interactive Rebase: Squash, Reword, Fixup",
+      "channel": "Fixture DevTools",
+      "url": "https://www.youtube.com/results?search_query=Git+interactive+rebase+squash+fixup+demo",
+      "duration_minutes": 16,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the applied stage because it covers fix, git, interactive rebase, messy for this goal within 16 minutes. Its short runtime fits the stated preference for concise demos. It avoids spending the main slot on git commit, which the learner already knows. Evidence: Uses a messy branch to demonstrate git rebase -i, squashing work-in-progress commits, rewording messages, fixup, aborting safely, and force-with-lease.",
+      "covers": [
+        "fix",
+        "git",
+        "interactive rebase",
+        "messy",
+        "rebase"
+      ],
+      "skips_for_learner": [
+        "git commit"
+      ]
+    },
+    {
+      "rank": 2,
+      "video_id": "fixture-git-rebase",
+      "title": "Git Rebase vs Merge with a Real Feature Branch",
+      "channel": "Fixture DevTools",
+      "url": "https://www.youtube.com/results?search_query=Git+rebase+vs+merge+feature+branch+demo",
+      "duration_minutes": 18,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the applied stage because it covers git, history, merge, rebase for this goal within 18 minutes. Its short runtime fits the stated preference for concise demos. It avoids spending the main slot on git commit, which the learner already knows. Evidence: Shows the same feature branch integrated by merge and by rebase, explains when history is rewritten, and gives team workflow rules of thumb.",
+      "covers": [
+        "git",
+        "history",
+        "merge",
+        "rebase",
+        "team",
+        "vs"
+      ],
+      "skips_for_learner": [
+        "git commit"
+      ]
+    },
+    {
+      "rank": 3,
+      "video_id": "fixture-git-conflicts",
+      "title": "Resolve Git Merge and Rebase Conflicts without Panic",
+      "channel": "Fixture DevTools",
+      "url": "https://www.youtube.com/results?search_query=resolve+git+merge+rebase+conflicts+demo",
+      "duration_minutes": 21,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the debugging stage because it covers git, merge, merge conflicts, rebase for this goal within 21 minutes. It avoids spending the main slot on git push, which the learner already knows. Evidence: Creates a conflict intentionally, reads conflict markers, chooses changes, continues a rebase, aborts safely, and explains when to ask teammates before force pushing.",
+      "covers": [
+        "git",
+        "merge",
+        "merge conflicts",
+        "rebase",
+        "team"
+      ],
+      "skips_for_learner": [
+        "git push"
+      ]
+    }
+  ],
+  "total_duration_minutes": 55,
+  "reasoning_trace": {
+    "source_mode": "fixture",
+    "search_queries_used": [
+      "rebase fix tutorial",
+      "interactive rebase fix tutorial",
+      "merge conflicts fix tutorial",
+      "Fix messy Git history and understand rebase vs merge for team workflows for experienced developers",
+      "Fix messy Git history and understand rebase vs merge for team workflows"
+    ],
+    "candidates_considered": 4,
+    "candidates_rejected_summary": [
+      {
+        "title": "CUDA Memory Hierarchy and Coalescing for Kernel Performance",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      }
+    ],
+    "deduplication_notes": "No near-duplicate selected videos crossed the overlap threshold.",
+    "budget_tradeoffs": "Greedy budget packing chose 3 videos totaling 55 minutes from 3 eligible candidates (4 scored), targeting 2-4 videos for this budget."
+  },
+  "warnings": [
+    "Used the bundled fixture catalog because live YouTube discovery was not available or not requested."
+  ]
+}

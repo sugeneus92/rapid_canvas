@@ -1,0 +1,25 @@
+dimensions:
+  goal_alignment:
+    scale: 1-5
+    question: Does the selected path plausibly achieve the stated goal?
+  personalization:
+    scale: 1-5
+    question: Does the curriculum use background, known topics, unknown topics, and constraints?
+  ordering:
+    scale: 1-5
+    question: Are prerequisites and setup placed before advanced or project material?
+  efficiency:
+    scale: 1-5
+    question: Is the time budget used well without padding or overlong detours?
+  reason_quality:
+    scale: 1-5
+    question: Are inclusion reasons specific and grounded in candidate evidence?
+  trace_quality:
+    scale: 1-5
+    question: Does the trace explain search, rejection, deduplication, and budget tradeoffs?
+
+targets:
+  budget_adherence: 1.0
+  constraint_violations: 0
+  unknown_coverage: 0.8
+  reason_grounding: 0.8

@@ -1,0 +1,114 @@
+{
+  "persona_id": "expert_cuda_kernel_optimization",
+  "goal": "Optimize a custom CUDA kernel for matrix operations in a PyTorch extension",
+  "time_budget_minutes": 150,
+  "curriculum": [
+    {
+      "rank": 1,
+      "video_id": "fixture-cuda-pytorch-extension",
+      "title": "Write and Benchmark a PyTorch CUDA Extension",
+      "channel": "Fixture Systems",
+      "url": "https://www.youtube.com/results?search_query=PyTorch+CUDA+extension+benchmark+tutorial",
+      "duration_minutes": 29,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the setup stage because it covers cuda, custom, extension, kernel for this goal within 29 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on PyTorch, C++, which the learner already knows. Evidence: Implements a PyTorch CUDA extension, builds setup glue, passes tensors to a custom kernel, benchmarks throughput, and checks numerical correctness.",
+      "covers": [
+        "cuda",
+        "custom",
+        "extension",
+        "kernel",
+        "kernel optimization",
+        "operations"
+      ],
+      "skips_for_learner": [
+        "PyTorch",
+        "C++"
+      ]
+    },
+    {
+      "rank": 2,
+      "video_id": "fixture-cuda-tiling",
+      "title": "Optimizing Matrix Multiplication Kernels with Shared Memory Tiling",
+      "channel": "Fixture Systems",
+      "url": "https://www.youtube.com/results?search_query=CUDA+shared+memory+tiling+matrix+multiplication+kernel",
+      "duration_minutes": 47,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the project stage because it covers cuda, kernel, kernel optimization, matrix for this goal within 47 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on profiling, which the learner already knows. Evidence: Focuses on kernel optimization.",
+      "covers": [
+        "cuda",
+        "kernel",
+        "kernel optimization",
+        "matrix",
+        "shared memory"
+      ],
+      "skips_for_learner": [
+        "profiling"
+      ]
+    },
+    {
+      "rank": 3,
+      "video_id": "fixture-cuda-memory",
+      "title": "CUDA Memory Hierarchy and Coalescing for Kernel Performance",
+      "channel": "Fixture Systems",
+      "url": "https://www.youtube.com/results?search_query=CUDA+memory+hierarchy+coalescing+kernel+performance",
+      "duration_minutes": 42,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the debugging stage because it covers cuda, CUDA memory hierarchy, kernel, kernel optimization for this goal within 42 minutes. It avoids spending the main slot on C++, which the learner already knows. Evidence: Uses matrix kernels to show memory coalescing, shared memory tiling, bank conflicts, and Nsight profiler signals.",
+      "covers": [
+        "cuda",
+        "CUDA memory hierarchy",
+        "kernel",
+        "kernel optimization",
+        "matrix",
+        "memory coalescing"
+      ],
+      "skips_for_learner": [
+        "C++"
+      ]
+    },
+    {
+      "rank": 4,
+      "video_id": "fixture-cuda-nsight",
+      "title": "Nsight Compute Workflow for CUDA Kernel Bottlenecks",
+      "channel": "Fixture Systems",
+      "url": "https://www.youtube.com/results?search_query=Nsight+Compute+CUDA+kernel+bottlenecks+workflow",
+      "duration_minutes": 32,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the advanced stage because it covers cuda, kernel, kernel optimization, Nsight for this goal within 32 minutes. It avoids spending the main slot on profiling, which the learner already knows. Evidence: Uses Nsight Compute on CUDA kernels to read memory throughput, occupancy, warp divergence, stall reasons, and source-correlated performance counters.",
+      "covers": [
+        "cuda",
+        "kernel",
+        "kernel optimization",
+        "Nsight"
+      ],
+      "skips_for_learner": [
+        "profiling"
+      ]
+    }
+  ],
+  "total_duration_minutes": 150,
+  "reasoning_trace": {
+    "source_mode": "fixture",
+    "search_queries_used": [
+      "CUDA memory hierarchy optimize tutorial",
+      "shared memory optimize tutorial",
+      "kernel optimization optimize tutorial",
+      "Nsight optimize tutorial",
+      "memory coalescing optimize tutorial",
+      "Optimize a custom CUDA kernel for matrix operations in a PyTorch extension for experienced developers",
+      "Optimize a custom CUDA kernel for matrix operations in a PyTorch extension"
+    ],
+    "candidates_considered": 5,
+    "candidates_rejected_summary": [
+      {
+        "title": "CUDA Programming for Beginners",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      }
+    ],
+    "deduplication_notes": "No near-duplicate selected videos crossed the overlap threshold.",
+    "budget_tradeoffs": "Greedy budget packing chose 4 videos totaling 150 minutes from 4 eligible candidates (5 scored), targeting 3-5 videos for this budget."
+  },
+  "warnings": [
+    "Used the bundled fixture catalog because live YouTube discovery was not available or not requested."
+  ]
+}

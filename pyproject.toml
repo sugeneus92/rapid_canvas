@@ -1,0 +1,15 @@
+[project]
+name = "learning-curriculum-builder"
+version = "0.1.0"
+description = "A lightweight agent that builds tailored YouTube learning curricula."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+transcripts = ["youtube-transcript-api>=0.6.2"]
+
+[project.scripts]
+curriculum-builder = "curriculum_builder.main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

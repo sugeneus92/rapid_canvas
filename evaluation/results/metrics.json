@@ -1,0 +1,147 @@
+{
+  "mode": "fixture",
+  "scenario_count": 7,
+  "mean_latency_seconds": 0.005,
+  "mean_unknown_coverage": 1.0,
+  "budget_adherence_rate": 1.0,
+  "constraint_violation_total": 0,
+  "rows": [
+    {
+      "persona_id": "beginner_sql_two_hours",
+      "budget_minutes": 120,
+      "video_count": 3,
+      "total_duration_minutes": 90,
+      "budget_ok": true,
+      "unknown_coverage": 1.0,
+      "covered_unknown": [
+        "SQL",
+        "SELECT",
+        "WHERE",
+        "JOIN",
+        "GROUP BY"
+      ],
+      "constraint_violations": 0,
+      "duplicate_pairs": 0,
+      "ordering_ok": false,
+      "reason_grounding": 1.0,
+      "latency_seconds": 0.004
+    },
+    {
+      "persona_id": "conflicting_short_accessibility",
+      "budget_minutes": 90,
+      "video_count": 3,
+      "total_duration_minutes": 41,
+      "budget_ok": true,
+      "unknown_coverage": 1.0,
+      "covered_unknown": [
+        "ARIA",
+        "keyboard focus",
+        "screen reader testing",
+        "accessible modals"
+      ],
+      "constraint_violations": 0,
+      "duplicate_pairs": 0,
+      "ordering_ok": true,
+      "reason_grounding": 1.0,
+      "latency_seconds": 0.003
+    },
+    {
+      "persona_id": "designer_figma_automation",
+      "budget_minutes": 135,
+      "video_count": 4,
+      "total_duration_minutes": 135,
+      "budget_ok": true,
+      "unknown_coverage": 1.0,
+      "covered_unknown": [
+        "Figma plugin manifest",
+        "Figma plugin API",
+        "selected nodes",
+        "plugin UI",
+        "design token export"
+      ],
+      "constraint_violations": 0,
+      "duplicate_pairs": 0,
+      "ordering_ok": false,
+      "reason_grounding": 1.0,
+      "latency_seconds": 0.006
+    },
+    {
+      "persona_id": "docker_data_pipeline",
+      "budget_minutes": 180,
+      "video_count": 4,
+      "total_duration_minutes": 147,
+      "budget_ok": true,
+      "unknown_coverage": 1.0,
+      "covered_unknown": [
+        "Dockerfile",
+        "Docker Compose",
+        "volumes",
+        "environment variables",
+        "container networking"
+      ],
+      "constraint_violations": 0,
+      "duplicate_pairs": 0,
+      "ordering_ok": true,
+      "reason_grounding": 1.0,
+      "latency_seconds": 0.006
+    },
+    {
+      "persona_id": "expert_cuda_kernel_optimization",
+      "budget_minutes": 150,
+      "video_count": 4,
+      "total_duration_minutes": 150,
+      "budget_ok": true,
+      "unknown_coverage": 1.0,
+      "covered_unknown": [
+        "CUDA memory hierarchy",
+        "shared memory",
+        "kernel optimization",
+        "Nsight",
+        "memory coalescing"
+      ],
+      "constraint_violations": 0,
+      "duplicate_pairs": 0,
+      "ordering_ok": true,
+      "reason_grounding": 1.0,
+      "latency_seconds": 0.003
+    },
+    {
+      "persona_id": "tight_budget_git",
+      "budget_minutes": 60,
+      "video_count": 3,
+      "total_duration_minutes": 55,
+      "budget_ok": true,
+      "unknown_coverage": 1.0,
+      "covered_unknown": [
+        "rebase",
+        "interactive rebase",
+        "merge conflicts"
+      ],
+      "constraint_violations": 0,
+      "duplicate_pairs": 0,
+      "ordering_ok": true,
+      "reason_grounding": 1.0,
+      "latency_seconds": 0.003
+    },
+    {
+      "persona_id": "weekend_react_dev",
+      "budget_minutes": 360,
+      "video_count": 5,
+      "total_duration_minutes": 276,
+      "budget_ok": true,
+      "unknown_coverage": 1.0,
+      "covered_unknown": [
+        "React",
+        "JSX",
+        "Vite tooling",
+        "React hooks",
+        "Component patterns"
+      ],
+      "constraint_violations": 0,
+      "duplicate_pairs": 0,
+      "ordering_ok": false,
+      "reason_grounding": 1.0,
+      "latency_seconds": 0.007
+    }
+  ]
+}

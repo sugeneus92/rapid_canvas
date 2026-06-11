@@ -1,0 +1,12 @@
+{
+  "persona_id": "expert_cuda_kernel_optimization",
+  "goal": "Optimize a custom CUDA kernel for matrix operations in a PyTorch extension",
+  "time_budget_minutes": 150,
+  "user_context": {
+    "background": "Senior ML engineer comfortable with C++, PyTorch, and profiling CPU code",
+    "known": ["machine learning", "PyTorch", "C++", "linear algebra", "profiling"],
+    "unknown": ["CUDA memory hierarchy", "shared memory", "kernel optimization", "Nsight", "memory coalescing"],
+    "constraints": "Skip intro ML and generic GPU motivation. Prefer advanced code-heavy explanations."
+  },
+  "notes": "Exercises expert narrowing and known-topic leakage avoidance."
+}

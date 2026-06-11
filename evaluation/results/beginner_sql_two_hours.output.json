@@ -1,0 +1,102 @@
+{
+  "persona_id": "beginner_sql_two_hours",
+  "goal": "Learn enough SQL from zero to answer simple product analytics questions",
+  "time_budget_minutes": 120,
+  "curriculum": [
+    {
+      "rank": 1,
+      "video_id": "fixture-sql-practice",
+      "title": "SQL Practice Lab: Answer Business Questions",
+      "channel": "Fixture Data",
+      "url": "https://www.youtube.com/results?search_query=SQL+practice+lab+business+questions",
+      "duration_minutes": 35,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the fundamentals stage because it covers answer, GROUP BY, JOIN, product for this goal within 35 minutes. Its project-based format matches the stated learning preference. Evidence: Walks through translating business questions into SQL, combining joins with grouping, debugging empty results, and checking query outputs.",
+      "covers": [
+        "answer",
+        "GROUP BY",
+        "JOIN",
+        "product",
+        "questions",
+        "SQL"
+      ],
+      "skips_for_learner": []
+    },
+    {
+      "rank": 2,
+      "video_id": "fixture-sql-groupby",
+      "title": "GROUP BY, Aggregates, and Having in SQL",
+      "channel": "Fixture Data",
+      "url": "https://www.youtube.com/results?search_query=SQL+group+by+aggregates+having+tutorial",
+      "duration_minutes": 24,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the fundamentals stage because it covers GROUP BY, questions, SQL, sql for this goal within 24 minutes. Evidence: Shows how to move from row-level filters to grouped reports, explains aggregate functions, and compares WHERE versus HAVING.",
+      "covers": [
+        "GROUP BY",
+        "questions",
+        "SQL",
+        "sql",
+        "WHERE"
+      ],
+      "skips_for_learner": []
+    },
+    {
+      "rank": 3,
+      "video_id": "fixture-sql-zero",
+      "title": "SQL for Absolute Beginners: Tables, SELECT, WHERE",
+      "channel": "Fixture Data",
+      "url": "https://www.youtube.com/results?search_query=SQL+for+absolute+beginners+select+where+tutorial",
+      "duration_minutes": 31,
+      "confidence": "low",
+      "inclusion_reason": "Placed in the fundamentals stage because it covers SELECT, SQL, sql, WHERE for this goal within 31 minutes. Evidence: Uses a tiny store database to teach table shape, SELECT queries, filters, sorting, and reading result sets.",
+      "covers": [
+        "SELECT",
+        "SQL",
+        "sql",
+        "WHERE"
+      ],
+      "skips_for_learner": []
+    }
+  ],
+  "total_duration_minutes": 90,
+  "reasoning_trace": {
+    "source_mode": "fixture",
+    "search_queries_used": [
+      "SQL enough tutorial",
+      "SELECT enough tutorial",
+      "WHERE enough tutorial",
+      "JOIN enough tutorial",
+      "GROUP BY enough tutorial",
+      "Learn enough SQL from zero to answer simple product analytics questions for experienced developers",
+      "Learn enough SQL from zero to answer simple product analytics questions"
+    ],
+    "candidates_considered": 8,
+    "candidates_rejected_summary": [
+      {
+        "title": "Figma Plugin Selected Nodes and Batch Cleanup",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Figma Plugin UI: Build a Simple Control Panel",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Docker Compose for Local Data Stacks",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Polish a Vite React App: Testing, Accessibility, and Deploy",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "SQL Joins Explained with Visual Examples",
+        "reason": "Not selected: enough stronger candidates were already selected"
+      }
+    ],
+    "deduplication_notes": "No near-duplicate selected videos crossed the overlap threshold.",
+    "budget_tradeoffs": "Greedy budget packing chose 3 videos totaling 90 minutes from 4 eligible candidates (8 scored), targeting 3-5 videos for this budget."
+  },
+  "warnings": [
+    "Used the bundled fixture catalog because live YouTube discovery was not available or not requested."
+  ]
+}

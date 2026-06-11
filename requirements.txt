@@ -1,0 +1,3 @@
+# No mandatory runtime dependencies.
+# Optional transcript enrichment for live YouTube candidates:
+youtube-transcript-api>=0.6.2

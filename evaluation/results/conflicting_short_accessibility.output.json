@@ -1,0 +1,123 @@
+{
+  "persona_id": "conflicting_short_accessibility",
+  "goal": "Learn web accessibility for React forms and modals well enough to fix a production UI",
+  "time_budget_minutes": 90,
+  "curriculum": [
+    {
+      "rank": 1,
+      "video_id": "fixture-accessibility-modals",
+      "title": "Accessible Modal Dialogs in React",
+      "channel": "Fixture Frontend",
+      "url": "https://www.youtube.com/results?search_query=accessible+modal+dialogs+React+15+minutes",
+      "duration_minutes": 15,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the fundamentals stage because it covers accessibility, accessible modals, ARIA, keyboard focus for this goal within 15 minutes. Evidence: Builds an accessible modal in React with role dialog, aria-labelledby, keyboard focus entry and return, Escape close behavior, and notes on focus traps.",
+      "covers": [
+        "accessibility",
+        "accessible modals",
+        "ARIA",
+        "keyboard focus",
+        "modals",
+        "react"
+      ],
+      "skips_for_learner": []
+    },
+    {
+      "rank": 2,
+      "video_id": "fixture-accessibility-aria-errors",
+      "title": "ARIA Error Messages for React Forms in 12 Minutes",
+      "channel": "Fixture Frontend",
+      "url": "https://www.youtube.com/results?search_query=React+forms+ARIA+error+messages+12+minutes",
+      "duration_minutes": 12,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the production stage because it covers accessibility, ARIA, forms, react for this goal within 12 minutes. Evidence: Implements accessible React form errors with visible labels, aria-describedby, inline validation text, required field wording, and quick screen reader checks.",
+      "covers": [
+        "accessibility",
+        "ARIA",
+        "forms",
+        "react",
+        "screen reader testing",
+        "ui"
+      ],
+      "skips_for_learner": []
+    },
+    {
+      "rank": 3,
+      "video_id": "fixture-accessibility-keyboard",
+      "title": "Keyboard Focus Debugging for Production UIs",
+      "channel": "Fixture Frontend",
+      "url": "https://www.youtube.com/results?search_query=keyboard+focus+debugging+production+UI+accessibility",
+      "duration_minutes": 14,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the production stage because it covers accessibility, fix, keyboard focus, production for this goal within 14 minutes. Evidence: Debugs keyboard focus in a realistic UI, checks tab order, fixes missing focus styles, restores focus after state changes, and uses browser tools to verify behavior.",
+      "covers": [
+        "accessibility",
+        "fix",
+        "keyboard focus",
+        "production",
+        "ui"
+      ],
+      "skips_for_learner": []
+    }
+  ],
+  "total_duration_minutes": 41,
+  "reasoning_trace": {
+    "source_mode": "fixture",
+    "search_queries_used": [
+      "ARIA web tutorial",
+      "keyboard focus web tutorial",
+      "screen reader testing web tutorial",
+      "accessible modals web tutorial",
+      "Learn web accessibility for React forms and modals well enough to fix a production UI for experienced developers",
+      "Learn web accessibility for React forms and modals well enough to fix a production UI"
+    ],
+    "candidates_considered": 13,
+    "candidates_rejected_summary": [
+      {
+        "title": "React Accessibility Patterns for Forms and Modals",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "Accessible Web Forms in 30 Minutes",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "Polish a Vite React App: Testing, Accessibility, and Deploy",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "Build a Habit Tracker in React from Scratch",
+        "reason": "Longer than the full learner time budget"
+      },
+      {
+        "title": "React + Vite Setup: Build Your First Component App",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "React Hooks by Building a Local State Habit List",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "Persist React Apps with Local Storage and Effects",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "Build Your First Figma Plugin with JavaScript",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "Figma Plugin UI: Build a Simple Control Panel",
+        "reason": "Violates explicit max-video-length constraint (15 minutes)"
+      },
+      {
+        "title": "React in 100 Seconds",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      }
+    ],
+    "deduplication_notes": "No near-duplicate selected videos crossed the overlap threshold.",
+    "budget_tradeoffs": "Greedy budget packing chose 3 videos totaling 41 minutes from 3 eligible candidates (4 scored), targeting 3-5 videos for this budget."
+  },
+  "warnings": [
+    "Used the bundled fixture catalog because live YouTube discovery was not available or not requested."
+  ]
+}

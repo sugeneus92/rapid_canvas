@@ -1,0 +1,12 @@
+{
+  "persona_id": "beginner_sql_two_hours",
+  "goal": "Learn enough SQL from zero to answer simple product analytics questions",
+  "time_budget_minutes": 120,
+  "user_context": {
+    "background": "Customer success manager who uses spreadsheets but has never queried a database",
+    "known": ["spreadsheets", "basic arithmetic"],
+    "unknown": ["SQL", "SELECT", "WHERE", "JOIN", "GROUP BY"],
+    "constraints": "Start from absolute basics and use examples. Avoid database administration setup rabbit holes."
+  },
+  "notes": "Exercises complete beginner sequencing and fundamentals-first ordering."
+}

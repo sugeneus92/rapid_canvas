@@ -1,0 +1,153 @@
+{
+  "persona_id": "docker_data_pipeline",
+  "goal": "Learn Docker well enough to containerize a Python data pipeline with Postgres locally",
+  "time_budget_minutes": 180,
+  "curriculum": [
+    {
+      "rank": 1,
+      "video_id": "fixture-docker-volumes-env",
+      "title": "Docker Volumes and Environment Variables for Python Jobs",
+      "channel": "Fixture DataOps",
+      "url": "https://www.youtube.com/results?search_query=Docker+volumes+environment+variables+Python+jobs",
+      "duration_minutes": 27,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the setup stage because it covers data, docker, environment variables, pipeline for this goal within 27 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Python, which the learner already knows. Evidence: Runs a Python data job with bind mounts for input files, named volumes for outputs, .env configuration, and clear rules for what belongs inside the image.",
+      "covers": [
+        "data",
+        "docker",
+        "environment variables",
+        "pipeline",
+        "python",
+        "volumes"
+      ],
+      "skips_for_learner": [
+        "Python"
+      ]
+    },
+    {
+      "rank": 2,
+      "video_id": "fixture-docker-pipelines",
+      "title": "Docker for Data Pipelines: Hands-on ETL Container",
+      "channel": "Fixture DataOps",
+      "url": "https://www.youtube.com/results?search_query=Docker+for+data+pipelines+ETL+container+tutorial",
+      "duration_minutes": 49,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the setup stage because it covers data, docker, Dockerfile, environment variables for this goal within 49 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Python, which the learner already knows. Evidence: Hands-on data pipeline container: Dockerfile, Python dependencies, bind mounts, environment variables, local CSV input, and reproducible runs.",
+      "covers": [
+        "data",
+        "docker",
+        "Dockerfile",
+        "environment variables",
+        "pipeline",
+        "python"
+      ],
+      "skips_for_learner": [
+        "Python"
+      ]
+    },
+    {
+      "rank": 3,
+      "video_id": "fixture-docker-networking",
+      "title": "Container Networking for Local Postgres Pipelines",
+      "channel": "Fixture DataOps",
+      "url": "https://www.youtube.com/results?search_query=container+networking+Postgres+Python+Docker+pipeline",
+      "duration_minutes": 33,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the project stage because it covers container networking, data, docker, Docker Compose for this goal within 33 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Python, which the learner already knows. Evidence: Explains service names, bridge networks, Postgres connection strings, health checks, startup ordering, and debugging connection refused errors in a local pipeline.",
+      "covers": [
+        "container networking",
+        "data",
+        "docker",
+        "Docker Compose",
+        "pipeline",
+        "postgres"
+      ],
+      "skips_for_learner": [
+        "Python"
+      ]
+    },
+    {
+      "rank": 4,
+      "video_id": "fixture-docker-compose",
+      "title": "Docker Compose for Local Data Stacks",
+      "channel": "Fixture DataOps",
+      "url": "https://www.youtube.com/results?search_query=Docker+Compose+Postgres+Python+data+pipeline",
+      "duration_minutes": 38,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the project stage because it covers data, docker, Docker Compose, pipeline for this goal within 38 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on Python, which the learner already knows. Evidence: Uses Docker Compose to run Postgres and a Python loader, explains services, networks, volumes, env files, and how to reset local state.",
+      "covers": [
+        "data",
+        "docker",
+        "Docker Compose",
+        "pipeline",
+        "postgres",
+        "python"
+      ],
+      "skips_for_learner": [
+        "Python"
+      ]
+    }
+  ],
+  "total_duration_minutes": 147,
+  "reasoning_trace": {
+    "source_mode": "fixture",
+    "search_queries_used": [
+      "Dockerfile docker tutorial",
+      "Docker Compose docker tutorial",
+      "volumes docker tutorial",
+      "environment variables docker tutorial",
+      "container networking docker tutorial",
+      "Learn Docker well enough to containerize a Python data pipeline with Postgres locally project tutorial",
+      "docker well enough containerize hands on project",
+      "Learn Docker well enough to containerize a Python data pipeline with Postgres locally for experienced developers"
+    ],
+    "candidates_considered": 18,
+    "candidates_rejected_summary": [
+      {
+        "title": "Figma Plugin UI: Build a Simple Control Panel",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Write and Benchmark a PyTorch CUDA Extension",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Automate Figma Design Tokens with the Plugin API",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Polish a Vite React App: Testing, Accessibility, and Deploy",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Optimizing Matrix Multiplication Kernels with Shared Memory Tiling",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "React Hooks by Building a Local State Habit List",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Build a Habit Tracker in React from Scratch",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Figma Plugin Selected Nodes and Batch Cleanup",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "React + Vite Setup: Build Your First Component App",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Build Your First Figma Plugin with JavaScript",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      }
+    ],
+    "deduplication_notes": "No near-duplicate selected videos crossed the overlap threshold.",
+    "budget_tradeoffs": "Greedy budget packing chose 4 videos totaling 147 minutes from 4 eligible candidates (18 scored), targeting 4-6 videos for this budget."
+  },
+  "warnings": [
+    "Used the bundled fixture catalog because live YouTube discovery was not available or not requested."
+  ]
+}

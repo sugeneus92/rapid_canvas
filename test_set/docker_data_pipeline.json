@@ -1,0 +1,12 @@
+{
+  "persona_id": "docker_data_pipeline",
+  "goal": "Learn Docker well enough to containerize a Python data pipeline with Postgres locally",
+  "time_budget_minutes": 180,
+  "user_context": {
+    "background": "Data analyst comfortable with Python notebooks and SQL, new to infrastructure",
+    "known": ["Python", "SQL", "CSV files", "basic command line"],
+    "unknown": ["Dockerfile", "Docker Compose", "volumes", "environment variables", "container networking"],
+    "constraints": "Prefer hands-on labs over slides. I care about data pipeline examples, not generic web app deployment."
+  },
+  "notes": "Exercises niche domain adaptation and hands-on source preference."
+}

@@ -1,0 +1,12 @@
+{
+  "persona_id": "conflicting_short_accessibility",
+  "goal": "Learn web accessibility for React forms and modals well enough to fix a production UI",
+  "time_budget_minutes": 90,
+  "user_context": {
+    "background": "Frontend developer who ships React features but has limited accessibility experience",
+    "known": ["React components", "CSS", "HTML forms"],
+    "unknown": ["ARIA", "keyboard focus", "screen reader testing", "accessible modals"],
+    "constraints": "No video longer than 15 minutes, but I still need practical production guidance."
+  },
+  "notes": "Exercises conflicting constraints. The fixture catalog intentionally has few <=15m options, so warnings/tradeoffs matter."
+}

@@ -1,0 +1,12 @@
+{
+  "persona_id": "tight_budget_git",
+  "goal": "Fix messy Git history and understand rebase vs merge for team workflows",
+  "time_budget_minutes": 60,
+  "user_context": {
+    "background": "Junior full-stack developer joining a team with strict pull request hygiene",
+    "known": ["git commit", "git push", "basic branches"],
+    "unknown": ["rebase", "interactive rebase", "merge conflicts"],
+    "constraints": "Prefer short practical demos; no 3-hour full courses."
+  },
+  "notes": "Exercises tight budget packing and short practical content constraints."
+}

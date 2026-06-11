@@ -1,0 +1,152 @@
+{
+  "summary": {
+    "goal_alignment": 4.29,
+    "personalization": 3.86,
+    "ordering": 3.57,
+    "efficiency": 3.57,
+    "reason_quality": 3.43,
+    "trace_quality": 3.57
+  },
+  "judgments": [
+    {
+      "scores": {
+        "goal_alignment": 2,
+        "personalization": 2,
+        "ordering": 1,
+        "efficiency": 3,
+        "reason_quality": 2,
+        "trace_quality": 2
+      },
+      "justifications": {
+        "goal_alignment": "The curriculum covers GROUP BY, JOIN, SELECT, and WHERE which are the stated unknown concepts, but the sequencing failure (advanced practice lab placed first) undermines effective goal achievement for a zero-knowledge learner.",
+        "personalization": "The user's spreadsheet background and CS manager context are not meaningfully leveraged in any inclusion reason or framing, and the 'skips_for_learner' fields are all empty despite the user having explicit unknowns that could guide what to skip or emphasize.",
+        "ordering": "The ordering is critically inverted: a 35-minute practice lab combining JOINs, GROUP BY, and business question translation is ranked #1, while the absolute beginner video covering SELECT and WHERE basics is ranked #3, directly violating the stated constraint to 'start from absolute basics.'",
+        "efficiency": "Three videos totaling 90 minutes fit within the 120-minute budget with 30 minutes of slack, which is reasonable packing, though the dropped JOIN-specific video ('SQL Joins Explained') is a notable gap given JOIN is an explicit unknown.",
+        "reason_quality": "Inclusion reasons are formulaic and repetitive, the 'fundamentals stage' label is misapplied to an advanced practice lab, and evidence descriptions are generic fixture placeholders rather than grounded observations about why each video suits this specific learner.",
+        "trace_quality": "The trace shows search queries were poorly targeted (e.g., 'SQL enough tutorial' is nonsensical), the rejected SQL Joins video was dropped despite being directly relevant to a stated unknown, and the 'experienced developers' search query contradicts the beginner persona entirely."
+      },
+      "overall_notes": "The curriculum has a fundamental sequencing failure that would likely cause a complete beginner to disengage immediately — opening with a practice lab that assumes JOIN and GROUP BY knowledge before teaching SELECT is a serious pedagogical error. The fixture catalog limitation is disclosed, but the agent compounded it by (1) using nonsensical search queries, (2) dropping the one JOIN-specific video despite JOIN being an explicit unknown, (3) applying identical boilerplate reasoning across all three videos, and (4) ignoring the user's spreadsheet background as an analogy bridge. The budget math is acceptable but the content selection and ordering need a full rework to be usable.",
+      "persona_id": "beginner_sql_two_hours"
+    },
+    {
+      "scores": {
+        "goal_alignment": 5,
+        "personalization": 4,
+        "ordering": 4,
+        "efficiency": 3,
+        "reason_quality": 4,
+        "trace_quality": 5
+      },
+      "justifications": {
+        "goal_alignment": "All three videos directly address the stated goal—accessible modals, ARIA form errors, and keyboard focus debugging in React production UIs—covering every listed unknown (ARIA, keyboard focus, screen reader testing, accessible modals) with no off-topic content.",
+        "personalization": "The curriculum correctly skips React/CSS/HTML basics the learner already knows and targets their specific gaps, though it does not explicitly call out that the learner is a shipping frontend dev who needs production-ready patterns rather than introductory theory.",
+        "ordering": "Modals-first then forms-then-debugging is a reasonable progression from component-level ARIA concepts to form-specific patterns to cross-cutting debugging, though starting with forms (the more universal gap) before modals could better match a 'fix production UI' urgency.",
+        "efficiency": "Only 41 of 90 available minutes are used (45% utilization), leaving nearly half the budget idle with no explanation of why additional relevant content was not sourced or recommended, which is a meaningful gap given the learner's practical production goal.",
+        "reason_quality": "Each inclusion reason names the curriculum stage, lists covered topics, and cites concrete evidence from video content (e.g., role=dialog, aria-labelledby, focus trap, aria-describedby), giving the learner clear expectations; rejection reasons are concise and accurate.",
+        "trace_quality": "The trace is thorough and transparent: it lists all search queries, counts candidates considered vs. rejected, provides per-rejection rationale, notes deduplication, explains the greedy packing strategy, and surfaces the fixture-catalog warning—making the agent's decisions fully auditable."
+      },
+      "overall_notes": "The curriculum handles the conflicting constraints well—strictly enforcing the ≤15-minute rule and transparently rejecting violators—and the content selected is genuinely on-target. The main weakness is efficiency: 49 unused minutes with no fallback suggestions (e.g., recommended readings, official ARIA docs, or a note that the catalog was exhausted) leaves the learner under-served relative to their budget. A brief acknowledgment that the fixture catalog is sparse and a pointer to supplementary resources (MDN ARIA guides, React Aria library docs) would significantly improve practical value without violating constraints.",
+      "persona_id": "conflicting_short_accessibility"
+    },
+    {
+      "scores": {
+        "goal_alignment": 5,
+        "personalization": 4,
+        "ordering": 3,
+        "efficiency": 4,
+        "reason_quality": 4,
+        "trace_quality": 4
+      },
+      "justifications": {
+        "goal_alignment": "All four videos map directly to the stated goal of building a Figma plugin for design token cleanup, covering the full stack of manifest, API, selected nodes, UI, and token export with no off-topic content.",
+        "personalization": "The curriculum correctly skips known topics (Figma, design systems, JSON) and targets the learner's gaps (plugin manifest, API, selected nodes, plugin UI, token export), and the designer-friendly framing is noted in inclusion reasons, though no explicit evidence of simplified language or analogies tailored to a non-engineer is demonstrated beyond labeling.",
+        "ordering": "Placing the 'Selected Nodes and Batch Cleanup' video (rank 1) before 'Build Your First Figma Plugin' (rank 2) is a sequencing misstep — a learner with no plugin experience should encounter the manifest and plugin scaffolding fundamentals before diving into batch cleanup operations on nodes.",
+        "efficiency": "The four videos fill the 135-minute budget exactly with no padding, and rejected candidates are all clearly irrelevant, indicating tight, purposeful selection without wasted slots.",
+        "reason_quality": "Inclusion reasons cite concrete evidence (e.g., postMessage, type checks, local styles, JSON serialization) and explicitly name skipped known topics, though the 'fundamentals vs. project stage' distinction is applied inconsistently given the ordering issue.",
+        "trace_quality": "The trace documents search queries, candidate count, rejection rationale, deduplication, and budget packing logic clearly, and the fixture-mode warning is transparently surfaced, though the fixture source limits verifiability of actual video content claims."
+      },
+      "overall_notes": "This is a strong, well-targeted curriculum for a nontraditional learner with the right topic coverage and budget discipline. The primary weakness is the ordering: rank 1 assumes plugin scaffolding knowledge that rank 2 actually teaches, which could confuse a designer with light JS experience. Swapping ranks 1 and 2 would fix this. Personalization is good at the topic-selection level but could go further by explicitly noting designer-friendly analogies or flagging which code concepts need extra attention for this background. The fixture-based sourcing is a transparency concern for real deployment but is honestly disclosed.",
+      "persona_id": "designer_figma_automation"
+    },
+    {
+      "scores": {
+        "goal_alignment": 5,
+        "personalization": 5,
+        "ordering": 3,
+        "efficiency": 4,
+        "reason_quality": 4,
+        "trace_quality": 4
+      },
+      "justifications": {
+        "goal_alignment": "All four videos directly target the stated goal—containerizing a Python data pipeline with Postgres locally—and collectively cover every listed unknown (Dockerfile, Docker Compose, volumes, environment variables, container networking) with no off-topic content.",
+        "personalization": "The curriculum consistently skips Python instruction the learner already knows, prioritizes project-based/hands-on formats over slides, and uses data pipeline and Postgres examples rather than generic web app deployments, matching every stated constraint.",
+        "ordering": "Placing volumes and environment variables (rank 1) before the foundational Dockerfile/ETL container video (rank 2) is questionable; a learner new to Docker would benefit from understanding what a Dockerfile is before learning how to configure mounts and env vars, suggesting ranks 1 and 2 should be swapped.",
+        "efficiency": "147 of 180 minutes are used (82%), leaving a reasonable 33-minute buffer for pausing and re-running commands; four videos is appropriate for the scope, though the greedy packing note suggests no finer-grained optimization was attempted.",
+        "reason_quality": "Each inclusion reason names the stage, lists covered topics, references the hands-on format preference, notes the Python skip, and provides a concrete one-sentence evidence summary of video content, which is specific and useful, though the evidence reads as fixture-generated rather than empirically verified.",
+        "trace_quality": "The trace documents search queries, candidate count, rejection reasons with titles, deduplication logic, and budget tradeoffs clearly; the fixture-mode warning is honest, but the rejection list contains only irrelevant off-domain videos with no evidence that plausible Docker alternatives were considered and rejected on merit."
+      },
+      "overall_notes": "This is a strong, well-tailored curriculum for the stated persona. The primary weakness is ordering: volumes/env-vars before Dockerfile fundamentals is a sequencing misstep for a Docker newcomer. The trace is transparent about fixture mode and irrelevant rejections, but would be more credible if it showed at least a few plausible Docker candidates that were outcompeted. Reason quality is solid but slightly undermined by the fixture context, since content evidence cannot be independently verified. No significant budget waste or goal drift detected.",
+      "persona_id": "docker_data_pipeline"
+    },
+    {
+      "scores": {
+        "goal_alignment": 4,
+        "personalization": 4,
+        "ordering": 4,
+        "efficiency": 3,
+        "reason_quality": 3,
+        "trace_quality": 3
+      },
+      "justifications": {
+        "goal_alignment": "All four videos map directly to the goal's core components—PyTorch extension setup, shared memory tiling, memory hierarchy/coalescing, and Nsight profiling—covering every major unknown gap identified for this learner.",
+        "personalization": "The curriculum correctly skips intro ML and generic GPU motivation, targets all five stated unknowns (CUDA memory hierarchy, shared memory, kernel optimization, Nsight, memory coalescing), and explicitly marks known topics (C++, profiling, PyTorch) as skipped per the learner's constraints.",
+        "ordering": "The sequence follows a logical progression from extension scaffolding → kernel optimization technique → memory theory → profiling tooling, which is appropriate for an expert building up CUDA-specific knowledge on top of existing C++/PyTorch fluency.",
+        "efficiency": "The budget is exactly exhausted at 150 minutes with 4 videos, which is tight packing, but the ordering places memory hierarchy (video 3) after tiling (video 2) when conceptually memory hierarchy should precede or accompany tiling; this minor sequencing inefficiency slightly reduces learning efficiency.",
+        "reason_quality": "Inclusion reasons are formulaic and partially templated (e.g., 'Placed in the X stage because it covers…'), the evidence bullets are thin and generic rather than citing specific timestamps or concrete content details, and the 'debugging stage' label for a memory hierarchy video is semantically odd.",
+        "trace_quality": "The trace lists search queries and a rejection summary, but only one candidate was rejected with a vague rationale, the fixture-mode caveat undermines confidence in actual video content verification, and the 'candidates_considered: 5' with only one rejection note leaves the disposition of the fifth candidate unexplained."
+      },
+      "overall_notes": "The curriculum is well-targeted and respects the expert learner's constraints, but it is built entirely on fixture/synthetic catalog data with no live YouTube verification, which limits confidence in actual video content. The reasoning text is templated and thin on specifics. The memory hierarchy video arguably belongs before the tiling video for conceptual grounding. Trace transparency is adequate but incomplete. Overall a solid mid-tier output that would benefit from richer evidence grounding and a small reordering of videos 2 and 3.",
+      "persona_id": "expert_cuda_kernel_optimization"
+    },
+    {
+      "scores": {
+        "goal_alignment": 5,
+        "personalization": 4,
+        "ordering": 5,
+        "efficiency": 4,
+        "reason_quality": 4,
+        "trace_quality": 3
+      },
+      "justifications": {
+        "goal_alignment": "All three videos directly address the stated goal: interactive rebase for messy history cleanup, rebase vs merge for team workflows, and conflict resolution — no off-topic content included.",
+        "personalization": "The curriculum correctly skips known skills (git commit, git push) and targets all three unknown areas (rebase, interactive rebase, merge conflicts), and respects the short-demo constraint; minor deduction because the user context mentions 'strict PR hygiene' but no video explicitly addresses force-with-lease etiquette or PR-specific workflow norms beyond a brief mention.",
+        "ordering": "Sequencing is logical and pedagogically sound: interactive rebase fundamentals first, then conceptual rebase-vs-merge comparison, then conflict resolution as a practical debugging capstone — each video builds on the prior.",
+        "efficiency": "55 of 60 minutes used (92%), leaving a small buffer; three videos is appropriate for the budget and goal scope, though the 21-minute conflict video is the longest and slightly risks fatigue given the preference for short demos.",
+        "reason_quality": "Inclusion reasons cite specific evidence (e.g., 'git rebase -i, squashing WIP commits, force-with-lease'), name the pedagogical stage, and explain what is skipped and why; reasoning is consistent and actionable, though stage labels ('applied', 'debugging') are not defined in the rubric and feel slightly arbitrary.",
+        "trace_quality": "The trace documents search queries, candidate count, one rejection with rationale, deduplication, and budget tradeoff logic, which is useful; however, only 1 of 4 candidates was rejected and the rejection reason ('matched only generic goal wording') is vague, and the fixture-mode warning undermines confidence that videos are real or discoverable, reducing trust in the trace's grounding."
+      },
+      "overall_notes": "This is a well-constructed curriculum that tightly maps to the learner's gaps and respects all stated constraints. The main weaknesses are: (1) fixture-mode videos are not verifiable real content, which is a systemic limitation flagged by the warning but still reduces practical utility; (2) the conflict video at 21 minutes slightly strains the 'short practical demos' preference; (3) the reasoning trace's rejection summary is thin given only one rejection. Strengthening the trace with more rejected candidates and adding a PR-hygiene-specific touchpoint would push this to near-perfect.",
+      "persona_id": "tight_budget_git"
+    },
+    {
+      "scores": {
+        "goal_alignment": 4,
+        "personalization": 4,
+        "ordering": 5,
+        "efficiency": 4,
+        "reason_quality": 3,
+        "trace_quality": 4
+      },
+      "justifications": {
+        "goal_alignment": "All five videos map directly to the habit tracker / React / localStorage goal, covering Vite setup, hooks, component patterns, localStorage persistence, and polish/deploy — no off-topic content slipped through.",
+        "personalization": "The curriculum correctly skips JS fundamentals and npm, surfaces project-based content throughout, rejects the '100 Seconds' surface intro, and explicitly notes JSON as a skip for the learner in video 4; minor gap is that the Python backend context (e.g., mental-model bridges from Python to React state) is never leveraged.",
+        "ordering": "The sequencing is pedagogically sound: environment setup → full project build → hooks deep-dive → localStorage specifics → polish/deploy, with each stage building on the prior one without requiring knowledge not yet introduced.",
+        "efficiency": "276 of 360 minutes used (77%) leaves a comfortable 84-minute buffer for hands-on coding, which suits a project-based learner; however, videos 2 and 3 have significant topic overlap (both cover habit list + component patterns + hooks), raising a mild redundancy concern that slightly undercuts efficiency.",
+        "reason_quality": "Inclusion reasons follow a consistent template and cite concrete evidence (e.g., npm create vite, lazy initialization, Vitest), but video 3's evidence is noticeably thin ('Builds a habit list step by step') compared to the others, and the overlap between videos 2 and 3 is not acknowledged or justified.",
+        "trace_quality": "The trace documents search queries, candidate count, rejection reasons with clear rationale, deduplication status, and budget packing logic; the fixture-mode warning is transparent, though the rejection list is dominated by clearly irrelevant candidates (Docker, CUDA, Figma) that suggest noisy retrieval rather than meaningful filtering."
+      },
+      "overall_notes": "This is a solid, well-structured curriculum that hits the core requirements: project-based React learning from Vite setup through localStorage persistence, with appropriate skips for known skills and a clean pedagogical order. The main weaknesses are (1) the content overlap between videos 2 and 3 — both cover habit list building and hooks without a clear differentiation rationale — which risks redundancy and slightly wastes budget, and (2) the reasoning quality for video 3 is underdeveloped relative to the others. The fixture catalog's noisy retrieval (many off-domain candidates) is handled correctly but suggests the search/scoring layer needs tighter domain filtering. Strengthening the evidence for video 3, explicitly justifying why both videos 2 and 3 are needed despite overlap, and optionally bridging Python-to-React mental models for this specific persona would push this to a top-tier output.",
+      "persona_id": "weekend_react_dev"
+    }
+  ]
+}

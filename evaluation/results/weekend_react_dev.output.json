@@ -1,0 +1,167 @@
+{
+  "persona_id": "weekend_react_dev",
+  "goal": "Build a small React app this weekend, something like a habit tracker with local storage",
+  "time_budget_minutes": 360,
+  "curriculum": [
+    {
+      "rank": 1,
+      "video_id": "fixture-react-vite-setup",
+      "title": "React + Vite Setup: Build Your First Component App",
+      "channel": "Fixture Academy",
+      "url": "https://www.youtube.com/results?search_query=React+Vite+setup+first+component+app",
+      "duration_minutes": 34,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the setup stage because it covers app, JSX, local, React for this goal within 34 minutes. Its project-based format matches the stated learning preference. It avoids spending the main slot on JavaScript fundamentals, npm, which the learner already knows. Evidence: Covers npm create vite, project file structure, JSX expressions, component props, local dev server, and a small starter UI.",
+      "covers": [
+        "app",
+        "JSX",
+        "local",
+        "React",
+        "react",
+        "Vite tooling"
+      ],
+      "skips_for_learner": [
+        "JavaScript fundamentals",
+        "npm"
+      ]
+    },
+    {
+      "rank": 2,
+      "video_id": "fixture-react-habit-tracker",
+      "title": "Build a Habit Tracker in React from Scratch",
+      "channel": "Fixture Projects",
+      "url": "https://www.youtube.com/results?search_query=Build+a+habit+tracker+in+React+from+scratch",
+      "duration_minutes": 118,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the project stage because it covers Component patterns, habit, local, React for this goal within 118 minutes. Its project-based format matches the stated learning preference. Evidence: The project mirrors a weekend habit tracker: habit creation, check-ins, streak calculations, localStorage persistence, presentational and container component separation, and final",
+      "covers": [
+        "Component patterns",
+        "habit",
+        "local",
+        "React",
+        "react",
+        "storage"
+      ],
+      "skips_for_learner": []
+    },
+    {
+      "rank": 3,
+      "video_id": "fixture-react-hooks-state",
+      "title": "React Hooks by Building a Local State Habit List",
+      "channel": "Fixture Academy",
+      "url": "https://www.youtube.com/results?search_query=React+hooks+habit+list+local+state+tutorial",
+      "duration_minutes": 52,
+      "confidence": "high",
+      "inclusion_reason": "Placed in the project stage because it covers Component patterns, habit, local, React for this goal within 52 minutes. Its project-based format matches the stated learning preference. Evidence: Builds a habit list step by step.",
+      "covers": [
+        "Component patterns",
+        "habit",
+        "local",
+        "React",
+        "react",
+        "React hooks"
+      ],
+      "skips_for_learner": []
+    },
+    {
+      "rank": 4,
+      "video_id": "fixture-react-localstorage",
+      "title": "Persist React Apps with Local Storage and Effects",
+      "channel": "Fixture Academy",
+      "url": "https://www.youtube.com/results?search_query=React+localStorage+useEffect+tutorial",
+      "duration_minutes": 28,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the project stage because it covers app, local, React, react for this goal within 28 minutes. It avoids spending the main slot on JSON, which the learner already knows. Evidence: Shows lazy initialization from localStorage, JSON serialization, effect dependencies, and small error-handling patterns for browser storage.",
+      "covers": [
+        "app",
+        "local",
+        "React",
+        "react",
+        "React hooks",
+        "storage"
+      ],
+      "skips_for_learner": [
+        "JSON"
+      ]
+    },
+    {
+      "rank": 5,
+      "video_id": "fixture-react-testing-deploy",
+      "title": "Polish a Vite React App: Testing, Accessibility, and Deploy",
+      "channel": "Fixture Projects",
+      "url": "https://www.youtube.com/results?search_query=Vite+React+testing+accessibility+deploy+tutorial",
+      "duration_minutes": 44,
+      "confidence": "medium",
+      "inclusion_reason": "Placed in the production stage because it covers app, React, react, Vite tooling for this goal within 44 minutes. Its project-based format matches the stated learning preference. Evidence: Covers Vitest setup for a Vite app, testing user interactions, accessible labels, empty states, and deploying the finished React app as a static site.",
+      "covers": [
+        "app",
+        "React",
+        "react",
+        "Vite tooling"
+      ],
+      "skips_for_learner": []
+    }
+  ],
+  "total_duration_minutes": 276,
+  "reasoning_trace": {
+    "source_mode": "fixture",
+    "search_queries_used": [
+      "React react tutorial",
+      "JSX react tutorial",
+      "Vite tooling react tutorial",
+      "React hooks react tutorial",
+      "Component patterns react tutorial",
+      "Build a small React app this weekend, something like a habit tracker with local storage project tutorial",
+      "react app weekend something hands on project",
+      "Build a small React app this weekend, something like a habit tracker with local storage for experienced developers"
+    ],
+    "candidates_considered": 21,
+    "candidates_rejected_summary": [
+      {
+        "title": "React in 100 Seconds",
+        "reason": "Constraint violation: contains '100 seconds'"
+      },
+      {
+        "title": "Write and Benchmark a PyTorch CUDA Extension",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Container Networking for Local Postgres Pipelines",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Docker Compose for Local Data Stacks",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Automate Figma Design Tokens with the Plugin API",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Figma Plugin UI: Build a Simple Control Panel",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Optimizing Matrix Multiplication Kernels with Shared Memory Tiling",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Docker for Data Pipelines: Hands-on ETL Container",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Docker Volumes and Environment Variables for Python Jobs",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      },
+      {
+        "title": "Figma Plugin Selected Nodes and Batch Cleanup",
+        "reason": "Low relevance: matched only generic goal wording, not the learner's gaps"
+      }
+    ],
+    "deduplication_notes": "No near-duplicate selected videos crossed the overlap threshold.",
+    "budget_tradeoffs": "Greedy budget packing chose 5 videos totaling 276 minutes from 8 eligible candidates (20 scored), targeting 4-6 videos for this budget."
+  },
+  "warnings": [
+    "Used the bundled fixture catalog because live YouTube discovery was not available or not requested."
+  ]
+}
